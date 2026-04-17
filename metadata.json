@@ -1,0 +1,8 @@
+{
+  "name": "کیو‌آر فا (QRFa)",
+  "description": "پلتفرم جامع فارسی برای تولید، شخصی‌سازی، تولید گروهی و اسکن کدهای QR ویژه کاربران ایرانی و کسب‌وکارها.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
